@@ -3,14 +3,14 @@
 ## 📌 Descripción
 Este proyecto consiste en el desarrollo de una página web estática como parte del trabajo en equipo para la materia de desarrollo web. Incluye estructura HTML, estilos CSS y funcionalidades básicas con JavaScript.
 
-## 🧠 Integrantes
+##  Integrantes
 - Fernanda Neftaly Adame Prado
 - Xitlaly Del Angel Flores
 - Eliud Reyes Avila
 
 ## 📁 Estructura del proyecto
 
-### Funcionalidades 🚀
+### Funcionalidades 
 - Navegación básica entre secciones
 - Estilos personalizados con CSS
 - Interacciones simples con JavaScript
